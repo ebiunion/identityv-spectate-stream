@@ -1,6 +1,149 @@
 {
-  "updated_at": "2026-12-12T10:20:22.323481+00:00",
+  "updated_at": "2026-12-13T08:15:51.695636+00:00",
   "videos": [
+    {
+      "video_id": "wucLg7rTq2U",
+      "title": "泣き虫 #38 S45 達人観戦 Axe Boy 夜ラン #identityV #第五人格",
+      "character": "泣き虫",
+      "published_at": "2026-12-12T13:36:19Z",
+      "url": "https://www.youtube.com/watch?v=wucLg7rTq2U",
+      "is_live_archive": true,
+      "matches": [
+        {
+          "timestamp": "0:05:49",
+          "seconds": 349,
+          "map": "永眠町",
+          "player": "Spaceship24_7",
+          "rank": "5位"
+        },
+        {
+          "timestamp": "0:11:04",
+          "seconds": 664,
+          "map": "湖景村",
+          "player": "主食はロビー",
+          "rank": "13位"
+        },
+        {
+          "timestamp": "0:16:22",
+          "seconds": 982,
+          "map": "聖心病院",
+          "player": "お▭ばあちゃん",
+          "rank": "B"
+        },
+        {
+          "timestamp": "0:21:57",
+          "seconds": 1317,
+          "map": "湖景村",
+          "player": "ぱらねこ",
+          "rank": "1位"
+        },
+        {
+          "timestamp": "0:27:48",
+          "seconds": 1668,
+          "map": "聖心病院",
+          "player": "萌优",
+          "rank": "91位"
+        },
+        {
+          "timestamp": "0:33:57",
+          "seconds": 2037,
+          "map": "レオの思い出",
+          "player": "Paω_北亭嗑园",
+          "rank": "44位"
+        },
+        {
+          "timestamp": "0:40:14",
+          "seconds": 2414,
+          "map": "聖心病院",
+          "player": "丁寧に爆撃",
+          "rank": "30位"
+        },
+        {
+          "timestamp": "0:48:40",
+          "seconds": 2920,
+          "map": "中華街",
+          "player": "ぱらねこ",
+          "rank": "1位"
+        },
+        {
+          "timestamp": "0:57:08",
+          "seconds": 3428,
+          "map": "聖心病院",
+          "player": "主食はロビー",
+          "rank": "13位"
+        },
+        {
+          "timestamp": "1:04:09",
+          "seconds": 3849,
+          "map": "レオの思い出",
+          "player": "べるちーの",
+          "rank": "C"
+        },
+        {
+          "timestamp": "1:09:26",
+          "seconds": 4166,
+          "map": "湖景村",
+          "player": "ぱらねこ",
+          "rank": "1位"
+        },
+        {
+          "timestamp": "1:14:55",
+          "seconds": 4495,
+          "map": "赤の教会",
+          "player": "名叫|CZee|喵",
+          "rank": "7位"
+        },
+        {
+          "timestamp": "1:22:34",
+          "seconds": 4954,
+          "map": "永眠町",
+          "player": "Iloveanime",
+          "rank": "43位"
+        },
+        {
+          "timestamp": "1:30:59",
+          "seconds": 5459,
+          "map": "永眠町",
+          "player": "ぱらねこ",
+          "rank": "1位"
+        },
+        {
+          "timestamp": "1:36:45",
+          "seconds": 5805,
+          "map": "月の河公園",
+          "player": "しらふまる",
+          "rank": "11位"
+        },
+        {
+          "timestamp": "1:41:23",
+          "seconds": 6083,
+          "map": "中華街",
+          "player": "しろいモルガナ",
+          "rank": "B"
+        },
+        {
+          "timestamp": "1:46:51",
+          "seconds": 6411,
+          "map": "湖景村",
+          "player": "お▭ばあちゃん",
+          "rank": "B"
+        },
+        {
+          "timestamp": "1:52:03",
+          "seconds": 6723,
+          "map": "赤の教会",
+          "player": "ぱらねこ",
+          "rank": "1位"
+        },
+        {
+          "timestamp": "2:00:20",
+          "seconds": 7220,
+          "map": "赤の教会",
+          "player": "だらけも",
+          "rank": "55位"
+        }
+      ]
+    },
     {
       "video_id": "IZTXx1NHlEY",
       "title": "オペラ歌手 #79 S45 達人観戦 Opera Singer 昼ラン #identityV #第五人格",
