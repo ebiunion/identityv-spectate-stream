@@ -1,6 +1,414 @@
 {
-  "updated_at": "2026-12-13T08:15:51.695636+00:00",
+  "updated_at": "2026-12-14T08:47:39.746085+00:00",
   "videos": [
+    {
+      "video_id": "k1qL0dChsKw",
+      "title": "ボンボン #48 S45 達人観戦 Guard 26 昼ラン #identityV #第五人格",
+      "character": "ボンボン",
+      "published_at": "2026-12-14T08:31:38Z",
+      "url": "https://www.youtube.com/watch?v=k1qL0dChsKw",
+      "is_live_archive": true,
+      "matches": [
+        {
+          "timestamp": "0:05:33",
+          "seconds": 333,
+          "map": "永眠町",
+          "player": "まぐろnoたたき",
+          "rank": "54位"
+        },
+        {
+          "timestamp": "0:10:47",
+          "seconds": 647,
+          "map": "湖景村",
+          "player": "ばうむ滅園桃子",
+          "rank": "76位"
+        },
+        {
+          "timestamp": "0:16:35",
+          "seconds": 995,
+          "map": "赤の教会",
+          "player": "現実▭",
+          "rank": "30位"
+        },
+        {
+          "timestamp": "0:24:08",
+          "seconds": 1448,
+          "map": "湖景村",
+          "player": "ごま油愛好家",
+          "rank": "3位"
+        },
+        {
+          "timestamp": "0:30:03",
+          "seconds": 1803,
+          "map": "レオの思い出",
+          "player": "ʚKL_かず嫁ɞ",
+          "rank": "10位"
+        },
+        {
+          "timestamp": "0:35:26",
+          "seconds": 2126,
+          "map": "赤の教会",
+          "player": "まぐろnoたたき",
+          "rank": "54位"
+        },
+        {
+          "timestamp": "0:43:30",
+          "seconds": 2610,
+          "map": "軍需工場",
+          "player": "キリトƐï3",
+          "rank": "23位"
+        },
+        {
+          "timestamp": "0:51:14",
+          "seconds": 3074,
+          "map": "罪の森",
+          "player": "ごま油愛好家",
+          "rank": "3位"
+        },
+        {
+          "timestamp": "0:56:24",
+          "seconds": 3384,
+          "map": "湖景村",
+          "player": "まぐろnoたたき",
+          "rank": "54位"
+        },
+        {
+          "timestamp": "1:04:14",
+          "seconds": 3854,
+          "map": "聖心病院",
+          "player": "現実▭",
+          "rank": "30位"
+        },
+        {
+          "timestamp": "1:09:36",
+          "seconds": 4176,
+          "map": "月の河公園",
+          "player": "鉤心",
+          "rank": "9位"
+        },
+        {
+          "timestamp": "1:15:16",
+          "seconds": 4516,
+          "map": "湖景村",
+          "player": "爆裂熟睡",
+          "rank": "41位"
+        },
+        {
+          "timestamp": "1:20:54",
+          "seconds": 4854,
+          "map": "月の河公園",
+          "player": "ごま油愛好家",
+          "rank": "3位"
+        },
+        {
+          "timestamp": "1:26:49",
+          "seconds": 5209,
+          "map": "中華街",
+          "player": "ʚKL_かず嫁ɞ",
+          "rank": "10位"
+        },
+        {
+          "timestamp": "1:33:00",
+          "seconds": 5580,
+          "map": "湖景村",
+          "player": "デデデ細胞",
+          "rank": "15位"
+        },
+        {
+          "timestamp": "1:42:04",
+          "seconds": 6124,
+          "map": "軍需工場",
+          "player": "AstargazingW",
+          "rank": "51位"
+        },
+        {
+          "timestamp": "1:52:05",
+          "seconds": 6725,
+          "map": "中華街",
+          "player": "ごま油愛好家",
+          "rank": "3位"
+        },
+        {
+          "timestamp": "1:57:49",
+          "seconds": 7069,
+          "map": "聖心病院",
+          "player": "キラリƐï3",
+          "rank": "33位"
+        }
+      ]
+    },
+    {
+      "video_id": "zWm89PGEpic",
+      "title": "白黒無常 #42 S45 達人観戦 Wu Chang 朝ラン #identityV #第五人格",
+      "character": "白黒無常",
+      "published_at": "2026-12-13T22:26:06Z",
+      "url": "https://www.youtube.com/watch?v=zWm89PGEpic",
+      "is_live_archive": true,
+      "matches": [
+        {
+          "timestamp": "0:05:32",
+          "seconds": 332,
+          "map": "レオの思い出",
+          "player": "脳内がB_time",
+          "rank": "61位"
+        },
+        {
+          "timestamp": "0:12:59",
+          "seconds": 779,
+          "map": "永眠町",
+          "player": "x_SZU_x",
+          "rank": "C"
+        },
+        {
+          "timestamp": "0:21:01",
+          "seconds": 1261,
+          "map": "軍需工場",
+          "player": "イト？",
+          "rank": "2位"
+        },
+        {
+          "timestamp": "0:26:12",
+          "seconds": 1572,
+          "map": "罪の森",
+          "player": "왕속리",
+          "rank": "無徽章"
+        },
+        {
+          "timestamp": "0:30:55",
+          "seconds": 1855,
+          "map": "軍需工場",
+          "player": "Skdบรีรอ",
+          "rank": "13位"
+        },
+        {
+          "timestamp": "0:37:38",
+          "seconds": 2258,
+          "map": "湖景村",
+          "player": "Aru＠白黒OTP",
+          "rank": "3位"
+        },
+        {
+          "timestamp": "0:42:38",
+          "seconds": 2558,
+          "map": "湖景村",
+          "player": "ハン嬢",
+          "rank": "30位"
+        },
+        {
+          "timestamp": "0:50:03",
+          "seconds": 3003,
+          "map": "中華街",
+          "player": "イト？",
+          "rank": "2位"
+        },
+        {
+          "timestamp": "0:56:30",
+          "seconds": 3390,
+          "map": "軍需工場",
+          "player": "卍魔神",
+          "rank": "27位"
+        },
+        {
+          "timestamp": "1:04:43",
+          "seconds": 3883,
+          "map": "聖心病院",
+          "player": "脳内がB_time",
+          "rank": "61位"
+        },
+        {
+          "timestamp": "1:10:16",
+          "seconds": 4216,
+          "map": "中華街",
+          "player": "別班だよ",
+          "rank": "28位"
+        },
+        {
+          "timestamp": "1:15:45",
+          "seconds": 4545,
+          "map": "赤の教会",
+          "player": "イト？",
+          "rank": "2位"
+        },
+        {
+          "timestamp": "1:20:38",
+          "seconds": 4838,
+          "map": "赤の教会",
+          "player": "왕속리",
+          "rank": "無徽章"
+        },
+        {
+          "timestamp": "1:28:31",
+          "seconds": 5311,
+          "map": "中華街",
+          "player": "相思楓葉丹",
+          "rank": "46位"
+        },
+        {
+          "timestamp": "1:35:18",
+          "seconds": 5718,
+          "map": "湖景村",
+          "player": "Bluberyy紫",
+          "rank": "42位"
+        },
+        {
+          "timestamp": "1:43:49",
+          "seconds": 6229,
+          "map": "月の河公園",
+          "player": "卍魔神",
+          "rank": "27位"
+        },
+        {
+          "timestamp": "1:52:05",
+          "seconds": 6725,
+          "map": "永眠町",
+          "player": "イト？",
+          "rank": "2位"
+        },
+        {
+          "timestamp": "1:57:21",
+          "seconds": 7041,
+          "map": "レオの思い出",
+          "player": "Bluberyy紫",
+          "rank": "42位"
+        }
+      ]
+    },
+    {
+      "video_id": "d7QQBliWXwI",
+      "title": "蝋人形師 #37 S45 達人観戦 Wax Artist 朝ラン #identityV #第五人格",
+      "character": "蝋人形師",
+      "published_at": "2026-12-12T22:20:52Z",
+      "url": "https://www.youtube.com/watch?v=d7QQBliWXwI",
+      "is_live_archive": true,
+      "matches": [
+        {
+          "timestamp": "0:05:40",
+          "seconds": 340,
+          "map": "月の河公園",
+          "player": "1日2食で",
+          "rank": "B"
+        },
+        {
+          "timestamp": "0:10:51",
+          "seconds": 651,
+          "map": "永眠町",
+          "player": "車椅子食べよ",
+          "rank": "3位"
+        },
+        {
+          "timestamp": "0:16:57",
+          "seconds": 1017,
+          "map": "湖景村",
+          "player": "YEØJIN",
+          "rank": "1位"
+        },
+        {
+          "timestamp": "0:22:14",
+          "seconds": 1334,
+          "map": "湖景村",
+          "player": "1日2食で",
+          "rank": "B"
+        },
+        {
+          "timestamp": "0:28:09",
+          "seconds": 1689,
+          "map": "赤の教会",
+          "player": "鶏の声を聞く",
+          "rank": "B"
+        },
+        {
+          "timestamp": "0:37:09",
+          "seconds": 2229,
+          "map": "聖心病院",
+          "player": "YEØJIN",
+          "rank": "1位"
+        },
+        {
+          "timestamp": "0:41:10",
+          "seconds": 2470,
+          "map": "赤の教会",
+          "player": "白夜に戻ったよ",
+          "rank": "8位"
+        },
+        {
+          "timestamp": "0:46:12",
+          "seconds": 2772,
+          "map": "中華街",
+          "player": "ボストンマン",
+          "rank": "24位"
+        },
+        {
+          "timestamp": "0:53:36",
+          "seconds": 3216,
+          "map": "湖景村",
+          "player": "1日2食で",
+          "rank": "B"
+        },
+        {
+          "timestamp": "0:58:59",
+          "seconds": 3539,
+          "map": "聖心病院",
+          "player": "こっそりOW練",
+          "rank": "87位"
+        },
+        {
+          "timestamp": "1:07:05",
+          "seconds": 4025,
+          "map": "レオの思い出",
+          "player": "黑魔めーめー",
+          "rank": "5位"
+        },
+        {
+          "timestamp": "1:15:29",
+          "seconds": 4529,
+          "map": "軍需工場",
+          "player": "クッキーおばけ",
+          "rank": "B"
+        },
+        {
+          "timestamp": "1:23:00",
+          "seconds": 4980,
+          "map": "湖景村",
+          "player": "車椅子食べよ",
+          "rank": "3位"
+        },
+        {
+          "timestamp": "1:28:11",
+          "seconds": 5291,
+          "map": "永眠町",
+          "player": "ボストンマン",
+          "rank": "24位"
+        },
+        {
+          "timestamp": "1:35:20",
+          "seconds": 5720,
+          "map": "軍需工場",
+          "player": "YEØJIN",
+          "rank": "1位"
+        },
+        {
+          "timestamp": "1:45:16",
+          "seconds": 6316,
+          "map": "軍需工場",
+          "player": "黑魔めーめー",
+          "rank": "5位"
+        },
+        {
+          "timestamp": "1:51:24",
+          "seconds": 6684,
+          "map": "湖景村",
+          "player": "ボストンマン",
+          "rank": "24位"
+        },
+        {
+          "timestamp": "1:58:24",
+          "seconds": 7104,
+          "map": "湖景村",
+          "player": "1日2食で",
+          "rank": "B"
+        }
+      ]
+    },
     {
       "video_id": "wucLg7rTq2U",
       "title": "泣き虫 #38 S45 達人観戦 Axe Boy 夜ラン #identityV #第五人格",
