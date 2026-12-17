@@ -1,6 +1,285 @@
 {
-  "updated_at": "2026-12-17T01:10:23.497111+00:00",
+  "updated_at": "2026-12-17T23:13:16.062680+00:00",
   "videos": [
+    {
+      "video_id": "Vd9HCfLSUes",
+      "title": "ピエロ #38 S45 達人観戦 Smiley Face 夜ラン #identityV #第五人格",
+      "character": "ピエロ",
+      "published_at": "2026-12-17T18:36:41Z",
+      "url": "https://www.youtube.com/watch?v=Vd9HCfLSUes",
+      "is_live_archive": true,
+      "matches": [
+        {
+          "timestamp": "0:05:31",
+          "seconds": 331,
+          "map": "湖景村",
+          "player": "MZD乗りの男",
+          "rank": "4位"
+        },
+        {
+          "timestamp": "0:12:07",
+          "seconds": 727,
+          "map": "聖心病院",
+          "player": "▭▭▭▭▭猫▭",
+          "rank": "96位"
+        },
+        {
+          "timestamp": "0:18:19",
+          "seconds": 1099,
+          "map": "軍需工場",
+          "player": "Trí Nguyễn",
+          "rank": "B"
+        },
+        {
+          "timestamp": "0:25:44",
+          "seconds": 1544,
+          "map": "赤の教会",
+          "player": "七草ナズナ",
+          "rank": "1位"
+        },
+        {
+          "timestamp": "0:31:20",
+          "seconds": 1880,
+          "map": "湖景村",
+          "player": "Trí Nguyễn",
+          "rank": "B"
+        },
+        {
+          "timestamp": "0:37:25",
+          "seconds": 2245,
+          "map": "赤の教会",
+          "player": "Maduea111",
+          "rank": "70位"
+        },
+        {
+          "timestamp": "0:43:38",
+          "seconds": 2618,
+          "map": "中華街",
+          "player": "Trí Nguyễn",
+          "rank": "B"
+        },
+        {
+          "timestamp": "0:50:22",
+          "seconds": 3022,
+          "map": "湖景村",
+          "player": "|BlueBunny|",
+          "rank": "3位"
+        },
+        {
+          "timestamp": "0:57:34",
+          "seconds": 3454,
+          "map": "永眠町",
+          "player": "Trí Nguyễn",
+          "rank": "B"
+        },
+        {
+          "timestamp": "1:08:06",
+          "seconds": 4086,
+          "map": "レオの思い出",
+          "player": "|BlueBunny|",
+          "rank": "3位"
+        },
+        {
+          "timestamp": "1:13:23",
+          "seconds": 4403,
+          "map": "軍需工場",
+          "player": "Trí Nguyễn",
+          "rank": "B"
+        },
+        {
+          "timestamp": "1:20:37",
+          "seconds": 4837,
+          "map": "赤の教会",
+          "player": "＠9639＠",
+          "rank": "58位"
+        },
+        {
+          "timestamp": "1:25:40",
+          "seconds": 5140,
+          "map": "湖景村",
+          "player": "_カブ",
+          "rank": "26位"
+        },
+        {
+          "timestamp": "1:33:49",
+          "seconds": 5629,
+          "map": "月の河公園",
+          "player": "七草ナズナ",
+          "rank": "1位"
+        },
+        {
+          "timestamp": "1:39:16",
+          "seconds": 5956,
+          "map": "湖景村",
+          "player": "|BlueBunny|",
+          "rank": "3位"
+        },
+        {
+          "timestamp": "1:46:16",
+          "seconds": 6376,
+          "map": "中華街",
+          "player": "[[俺が守るよ]]",
+          "rank": "B"
+        },
+        {
+          "timestamp": "1:51:31",
+          "seconds": 6691,
+          "map": "月の河公園",
+          "player": "ちゅん吉のパイ",
+          "rank": "15位"
+        },
+        {
+          "timestamp": "1:58:02",
+          "seconds": 7082,
+          "map": "レオの思い出",
+          "player": "00代表",
+          "rank": "10位"
+        },
+        {
+          "timestamp": "2:03:13",
+          "seconds": 7393,
+          "map": "月の河公園",
+          "player": "Trí Nguyễn",
+          "rank": "B"
+        }
+      ]
+    },
+    {
+      "video_id": "yEcb4F2ZilI",
+      "title": "レオ #20 S45 達人観戦 Hell Ember 朝ラン #identityV #第五人格",
+      "character": "レオ",
+      "published_at": "2026-12-16T23:02:16Z",
+      "url": "https://www.youtube.com/watch?v=yEcb4F2ZilI",
+      "is_live_archive": true,
+      "matches": [
+        {
+          "timestamp": "0:05:29",
+          "seconds": 329,
+          "map": "永眠町",
+          "player": "罪はデカイのだ",
+          "rank": "C"
+        },
+        {
+          "timestamp": "0:10:55",
+          "seconds": 655,
+          "map": "聖心病院",
+          "player": "シャコぱんーち",
+          "rank": "43位"
+        },
+        {
+          "timestamp": "0:19:36",
+          "seconds": 1176,
+          "map": "永眠町",
+          "player": "変質者オレ",
+          "rank": "1位"
+        },
+        {
+          "timestamp": "0:26:54",
+          "seconds": 1614,
+          "map": "月の河公園",
+          "player": "シャコぱんーち",
+          "rank": "43位"
+        },
+        {
+          "timestamp": "0:33:14",
+          "seconds": 1994,
+          "map": "レオの思い出",
+          "player": "Reリー申す",
+          "rank": "47位"
+        },
+        {
+          "timestamp": "0:39:07",
+          "seconds": 2347,
+          "map": "聖心病院",
+          "player": "仁▭",
+          "rank": "15位"
+        },
+        {
+          "timestamp": "0:44:35",
+          "seconds": 2675,
+          "map": "軍需工場",
+          "player": "変質者オレ",
+          "rank": "1位"
+        },
+        {
+          "timestamp": "0:58:07",
+          "seconds": 3487,
+          "map": "永眠町",
+          "player": "仁▭",
+          "rank": "15位"
+        },
+        {
+          "timestamp": "1:04:45",
+          "seconds": 3885,
+          "map": "永眠町",
+          "player": "板割り業者",
+          "rank": "2位"
+        },
+        {
+          "timestamp": "1:10:03",
+          "seconds": 4203,
+          "map": "月の河公園",
+          "player": "Reリー申す",
+          "rank": "47位"
+        },
+        {
+          "timestamp": "1:15:47",
+          "seconds": 4547,
+          "map": "湖景村",
+          "player": "仁▭",
+          "rank": "15位"
+        },
+        {
+          "timestamp": "1:23:38",
+          "seconds": 5018,
+          "map": "聖心病院",
+          "player": "Reリー申す",
+          "rank": "47位"
+        },
+        {
+          "timestamp": "1:29:25",
+          "seconds": 5365,
+          "map": "赤の教会",
+          "player": "Fabrar21_",
+          "rank": "57位"
+        },
+        {
+          "timestamp": "1:35:11",
+          "seconds": 5711,
+          "map": "軍需工場",
+          "player": "仁▭",
+          "rank": "15位"
+        },
+        {
+          "timestamp": "1:43:07",
+          "seconds": 6187,
+          "map": "中華街",
+          "player": "Reリー申す",
+          "rank": "47位"
+        },
+        {
+          "timestamp": "1:50:20",
+          "seconds": 6620,
+          "map": "レオの思い出",
+          "player": "変質者オレ",
+          "rank": "1位"
+        },
+        {
+          "timestamp": "1:57:13",
+          "seconds": 7033,
+          "map": "聖心病院",
+          "player": "★獅子丸★",
+          "rank": "5位"
+        },
+        {
+          "timestamp": "2:02:59",
+          "seconds": 7379,
+          "map": "聖心病院",
+          "player": "仁▭",
+          "rank": "15位"
+        }
+      ]
+    },
     {
       "video_id": "pcrWqdjik9M",
       "title": "アイヴィ #30 S45 達人観戦 The Shadow 夜ラン #identityV #第五人格",
