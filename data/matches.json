@@ -1,6 +1,300 @@
 {
-  "updated_at": "2027-01-01T01:00:08.638331+00:00",
+  "updated_at": "2027-01-02T00:57:38.951888+00:00",
   "videos": [
+    {
+      "video_id": "_NXBz7EMUj0",
+      "title": "ルキノ #46 S45 達人観戦 Evil Reptilian 夜ラン #identityV #第五人格",
+      "character": "ルキノ",
+      "published_at": "2027-01-01T15:27:21Z",
+      "url": "https://www.youtube.com/watch?v=_NXBz7EMUj0",
+      "is_live_archive": true,
+      "matches": [
+        {
+          "timestamp": "0:05:31",
+          "seconds": 331,
+          "map": "永眠町",
+          "player": "Byyee",
+          "rank": "11位"
+        },
+        {
+          "timestamp": "0:10:26",
+          "seconds": 626,
+          "map": "月の河公園",
+          "player": "四月の公生",
+          "rank": "75位"
+        },
+        {
+          "timestamp": "0:17:38",
+          "seconds": 1058,
+          "map": "中華街",
+          "player": "フクロウOWL",
+          "rank": "26位"
+        },
+        {
+          "timestamp": "0:24:08",
+          "seconds": 1448,
+          "map": "レオの思い出",
+          "player": "じゃこ",
+          "rank": "20位"
+        },
+        {
+          "timestamp": "0:29:33",
+          "seconds": 1773,
+          "map": "レオの思い出",
+          "player": "참도마뱀",
+          "rank": "30位"
+        },
+        {
+          "timestamp": "0:36:15",
+          "seconds": 2175,
+          "map": "軍需工場",
+          "player": "内疚感",
+          "rank": "B"
+        },
+        {
+          "timestamp": "0:43:57",
+          "seconds": 2637,
+          "map": "レオの思い出",
+          "player": "フクロウOWL",
+          "rank": "26位"
+        },
+        {
+          "timestamp": "0:49:44",
+          "seconds": 2984,
+          "map": "軍需工場",
+          "player": "NYMt",
+          "rank": "23位"
+        },
+        {
+          "timestamp": "0:55:47",
+          "seconds": 3347,
+          "map": "湖景村",
+          "player": "別禮",
+          "rank": "34位"
+        },
+        {
+          "timestamp": "1:01:38",
+          "seconds": 3698,
+          "map": "レオの思い出",
+          "player": "| PW灬吟の果ノ",
+          "rank": "42位"
+        },
+        {
+          "timestamp": "1:06:39",
+          "seconds": 3999,
+          "map": "中華街",
+          "player": "蜥蜴一跳就撞牆",
+          "rank": "54位"
+        },
+        {
+          "timestamp": "1:13:46",
+          "seconds": 4426,
+          "map": "赤の教会",
+          "player": "ゑ|LuânVũ",
+          "rank": "12位"
+        },
+        {
+          "timestamp": "1:19:23",
+          "seconds": 4763,
+          "map": "永眠町",
+          "player": "可恶的追击酱",
+          "rank": "B"
+        },
+        {
+          "timestamp": "1:26:18",
+          "seconds": 5178,
+          "map": "軍需工場",
+          "player": "神不凌驾我凌驾",
+          "rank": "8位"
+        },
+        {
+          "timestamp": "1:32:11",
+          "seconds": 5531,
+          "map": "赤の教会",
+          "player": "rnen7q",
+          "rank": "62位"
+        },
+        {
+          "timestamp": "1:37:59",
+          "seconds": 5879,
+          "map": "軍需工場",
+          "player": "CtaR888",
+          "rank": "92位"
+        },
+        {
+          "timestamp": "1:44:52",
+          "seconds": 6292,
+          "map": "赤の教会",
+          "player": "神不凌驾我凌驾",
+          "rank": "8位"
+        },
+        {
+          "timestamp": "1:52:30",
+          "seconds": 6750,
+          "map": "月の河公園",
+          "player": "NYMt",
+          "rank": "23位"
+        },
+        {
+          "timestamp": "2:01:06",
+          "seconds": 7266,
+          "map": "湖景村",
+          "player": "BIG_JERA_STAR",
+          "rank": "43位"
+        }
+      ]
+    },
+    {
+      "video_id": "DEIce0sSljY",
+      "title": "蜘蛛 #39 S45 達人観戦 Soul Weaver 昼ラン #identityV #第五人格",
+      "character": "蜘蛛",
+      "published_at": "2027-01-01T06:32:13Z",
+      "url": "https://www.youtube.com/watch?v=DEIce0sSljY",
+      "is_live_archive": true,
+      "matches": [
+        {
+          "timestamp": "0:05:44",
+          "seconds": 344,
+          "map": "赤の教会",
+          "player": "R1pa_K",
+          "rank": "",
+          "character": "ボンボン"
+        },
+        {
+          "timestamp": "0:12:18",
+          "seconds": 738,
+          "map": "月の河公園",
+          "player": "いいこネオ",
+          "rank": "51位"
+        },
+        {
+          "timestamp": "0:18:28",
+          "seconds": 1108,
+          "map": "聖心病院",
+          "player": "穴llraman屋",
+          "rank": "B"
+        },
+        {
+          "timestamp": "0:24:21",
+          "seconds": 1461,
+          "map": "軍需工場",
+          "player": "継続は力なり",
+          "rank": "9位"
+        },
+        {
+          "timestamp": "0:28:56",
+          "seconds": 1736,
+          "map": "中華街",
+          "player": "しぬか生killか",
+          "rank": "1位"
+        },
+        {
+          "timestamp": "0:35:18",
+          "seconds": 2118,
+          "map": "罪の森",
+          "player": "モモジロー電鉄",
+          "rank": "64位"
+        },
+        {
+          "timestamp": "0:40:11",
+          "seconds": 2411,
+          "map": "月の河公園",
+          "player": "ひみつ132",
+          "rank": "70位"
+        },
+        {
+          "timestamp": "0:48:32",
+          "seconds": 2912,
+          "map": "聖心病院",
+          "player": "羅生門の春",
+          "rank": "B"
+        },
+        {
+          "timestamp": "0:54:11",
+          "seconds": 3251,
+          "map": "聖心病院",
+          "player": "穴llraman屋",
+          "rank": "B"
+        },
+        {
+          "timestamp": "1:00:14",
+          "seconds": 3614,
+          "map": "湖景村",
+          "player": "ぴえんちきん",
+          "rank": "5位"
+        },
+        {
+          "timestamp": "1:05:56",
+          "seconds": 3956,
+          "map": "レオの思い出",
+          "player": "ひみつ132",
+          "rank": "70位"
+        },
+        {
+          "timestamp": "1:12:21",
+          "seconds": 4341,
+          "map": "軍需工場",
+          "player": "Succubus",
+          "rank": "60位"
+        },
+        {
+          "timestamp": "1:19:47",
+          "seconds": 4787,
+          "map": "レオの思い出",
+          "player": "YT＠鹿鹿友維",
+          "rank": "25位"
+        },
+        {
+          "timestamp": "1:24:36",
+          "seconds": 5076,
+          "map": "赤の教会",
+          "player": "Succubus",
+          "rank": "60位"
+        },
+        {
+          "timestamp": "1:33:40",
+          "seconds": 5620,
+          "map": "赤の教会",
+          "player": "しぬか生killか",
+          "rank": "1位"
+        },
+        {
+          "timestamp": "1:38:56",
+          "seconds": 5936,
+          "map": "湖景村",
+          "player": "草食＠youtube",
+          "rank": "20位"
+        },
+        {
+          "timestamp": "1:44:29",
+          "seconds": 6269,
+          "map": "レオの思い出",
+          "player": "まつり。",
+          "rank": "37位"
+        },
+        {
+          "timestamp": "1:49:10",
+          "seconds": 6550,
+          "map": "永眠町",
+          "player": "草食＠youtube",
+          "rank": "20位"
+        },
+        {
+          "timestamp": "1:55:29",
+          "seconds": 6929,
+          "map": "湖景村",
+          "player": "YT＠鹿鹿友維",
+          "rank": "25位"
+        },
+        {
+          "timestamp": "2:02:02",
+          "seconds": 7322,
+          "map": "軍需工場",
+          "player": "Mグソクムシャ",
+          "rank": "6位"
+        }
+      ]
+    },
     {
       "video_id": "tndSuqWiNmM",
       "title": "隠者 #38 S45 達人観戦 Hermit 夜ラン #identityV #第五人格",
